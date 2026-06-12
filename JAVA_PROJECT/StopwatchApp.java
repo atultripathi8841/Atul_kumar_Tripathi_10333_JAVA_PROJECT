@@ -6,7 +6,7 @@ class Stopwatch {
     private long elapsedTime = 0;
     private boolean running = false;
 
-    public void start() {
+    public void start() {    
         if (!running) {
             startTime = System.currentTimeMillis();
             running = true;
